@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #F8F9FB;
+}
+
+.name {
+    text-align: center;
+    background-color: #1B283B;
+    color: white;
+    padding: 60px;
+}
+
+.name h1 {
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: 40px;
+    margin-bottom: 17px;
+}
+
+.name h3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 100;
+    font-size: 22px;
+    text-transform: capitalize;
+}
+
+.about {
+    text-align: center;
+    padding: 50px;
+    background-color: white;
+    margin: 30px 200px;
+}
+
+.about h2 {
+    font-family: sans-serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 200;
+}
+
+.education {
+    background-color: #DFF1FF;
+    text-align: center;
+    margin: 30px 200px;
+    padding: 50px;
+}
+
+.education h2 {
+    font-size: 30px;
+    font-family: sans-serif;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.education h4 {
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    background-color: white;
+    margin: 10px 100px;
+    padding: 10px;
+}
+
+.skills {
+    background-color: #FFF2C7;
+    text-align: center;
+    padding: 50px;
+    margin: 30px 200px;
+}
+
+.skills h2 {
+    font-size: 30px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.skills h4 {
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: white;
+    margin: 10px 100px;
+    padding: 10px;
+}
+
+.projects {
+    background-color: #EDEAFF;
+    text-align: center;
+    margin: 30px 200px;
+    padding: 50px;
+}
+
+.projects h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    margin-bottom: 15px;
+}
+
+.projects h4 {
+    background-color: white;
+    margin: 10px 100px;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+}
+
+.contact {
+    text-align: center;
+    background-color: #DDFCE7;
+    margin: 30px 200px;
+    padding: 50px;
+}
+
+.contact h2 {
+    font-family: sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.contact h4 {
+    background-color: white;
+    margin: 10px 100px;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+}
+
+.end{
+    background-color: #1B283B;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+}
